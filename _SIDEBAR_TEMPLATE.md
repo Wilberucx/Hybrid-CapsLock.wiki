@@ -1,0 +1,21 @@
+# HybridCapsLock Wiki
+
+- Home
+  - [[Home]]
+- Instalación y configuración
+  - [[INSTALLATION]]
+  - [[CONFIGURATION]]
+  - [[ARCHITECTURE]]
+  - [[ROADMAP]]
+- Capas y modos
+  - [[MODIFIER_MODE]]
+  - [[NVIM_LAYER]]
+  - [[LEADER_MODE]]
+  - [[WINDOWS_LAYER]]
+  - [[PROGRAM_LAYER]]
+  - [[TIMESTAMP_LAYER]]
+  - [[INFORMATION_LAYER]]
+  - [[EXCEL_LAYER]]
+- Desarrollo
+  - [[NVIM_COLON_MODE]]
+  - [[MANUAL_TESTS]]
